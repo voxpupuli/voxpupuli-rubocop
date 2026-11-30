@@ -18,5 +18,5 @@ Gem::Specification.new do |s|
   s.add_dependency 'rubocop-minitest', '~> 0.41.0'
   s.add_dependency 'rubocop-performance', '~> 1.27.0'
   s.add_dependency 'rubocop-rake', '~> 0.7.1'
-  s.add_dependency 'rubocop-rspec', '~> 3.10.2'
+  s.add_dependency 'rubocop-rspec', '>= 3.10.2', '< 3.12.0'
 end
